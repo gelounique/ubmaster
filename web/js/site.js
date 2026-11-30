@@ -33,9 +33,7 @@
 
   // ---------------------------------------------------------------- nav + software menu + reveal
   const nav = $('#nav'); addEventListener('scroll', () => nav.classList.toggle('solid', scrollY > 40), { passive: true });
-  const sw = $('#sw'), swb = $('button', sw);
-  swb.addEventListener('click', (e) => { e.stopPropagation(); const o = sw.classList.toggle('open'); swb.setAttribute('aria-expanded', o); });
-  document.addEventListener('click', (e) => { if (!sw.contains(e.target)) { sw.classList.remove('open'); swb.setAttribute('aria-expanded', 'false'); } });
+  /* Software-Menü entfällt: Header ist jetzt der einheitliche UNIQUEBABY-Header */
   const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12 });
   $$('.reveal').forEach((el) => io.observe(el));
 

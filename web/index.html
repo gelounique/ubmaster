@@ -29,6 +29,7 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="css/site.css?v=100">
+<link rel="stylesheet" href="ubx/ubx.css?v=202611301">
 </head>
 <body>
 
@@ -46,36 +47,22 @@
 
 <div id="ld" aria-hidden="true"><div class="ld-ico"><canvas id="ldRing" width="280" height="280"></canvas><img src="assets/ub-white.png" alt=""></div><span class="ld-pc" id="ldPc">0</span></div>
 
-<header class="nav" id="nav">
-  <a class="brand" href="#top" aria-label="UBMaster – nach oben"><img src="assets/ub-white.png" alt="UB"><b>UBMaster</b></a>
-  <nav class="links">
-    <a href="#kette">Module</a><a href="#loudness">Loudness</a><a href="#plugin">Plugin</a><a href="#vergleich">Vergleich</a><a href="#download">Download</a>
-    <div class="sw" id="sw">
-      <button type="button" aria-haspopup="true" aria-expanded="false">Software</button>
-      <div class="sw-menu" role="menu">
-        <a href="https://ubgrade.uniquebaby.de" role="menuitem"><img src="assets/fam-ubgrade.png" alt=""><span><b>UBGrade</b><i>COLOR GRADING · ADOBE &amp; DAVINCI</i></span></a>
-        <a href="https://ubtune.uniquebaby.de" role="menuitem"><img src="assets/fam-ubtune.png" alt=""><span><b>UBTune</b><i>REALTIME AUTOTUNE · VST3 / AU</i></span></a>
-        <a href="#top" class="cur" role="menuitem"><img src="assets/fam-ubmaster.png" alt=""><span><b>UBMaster</b><i>MASTERING SUITE · VST3 / AU</i></span></a>
-      </div>
-    </div>
-  </nav>
-  <a class="btn primary sm" href="#download">Download</a>
-</header>
+<header class="gh" id="nav"><div class="gh-in"><div class="gh-l"><a class="gh-logo" href="https://uniquebaby.de/" aria-label="Zurück zu UNIQUEBABY"><img class="w" src="ubx/uniquebaby.png" alt="UNIQUEBABY" height="17"><img class="m" src="ubx/ub-small.png" alt="UNIQUEBABY" height="24"></a><a class="gh-prod" href="#top">UBMaster<span class="t">Beta</span></a></div><div class="gh-r"><button class="gh-menu" type="button" aria-expanded="false" aria-controls="gh-nav" onclick="var o=this.closest('.gh').classList.toggle('open');this.setAttribute('aria-expanded',o)"><i aria-hidden="true"></i>Menü</button><nav aria-label="Navigation"><ul class="gh-nav" id="gh-nav"><li><a href="#kette">Module</a></li><li><a href="#loudness">Loudness</a></li><li><a href="#plugin">Plugin</a></li><li><a href="#vergleich">Vergleich</a></li><li><a href="https://uniquebaby.de/lab">UB Lab</a></li></ul></nav><a class="btn sm ubx-beta" href="#beta-anfragen" data-app="UBMaster">Beta anfragen</a></div></div></header>
 
 <main id="top">
 
 <section class="hero" id="hero">
   <div class="hero-txt">
-    <div class="eyebrow reveal">UBMASTER <span class="ver">1.0.0</span> · BY UNIQUE &amp; MELO</div>
+    <div class="eyebrow reveal">UBMaster <span class="ver">1.0.0</span> · by unique &amp; MELO</div>
     <h1 class="reveal">Laut genug.<br><span class="silver">Auf den Punkt.</span></h1>
     <p class="lead reveal">Die komplette Mastering-Kette in einem Plugin: EQ, Tape, Transient, Stereo, Exciter und True-Peak-Limiter – plus Loudness-Modi, die dir genau sagen, wie du dein Ziel für Spotify, Apple Music, YouTube oder SoundCloud triffst.</p>
     <div class="cta reveal">
-      <a class="btn primary" href="#download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4.5-4.5M12 14l-4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Download Windows &amp; Mac</a>
+      <a class="btn primary ubx-beta" href="#beta-anfragen" data-app="UBMaster">Beta anfragen</a>
       <a class="btn ghost" href="#loudness">Loudness-Modi ansehen</a>
     </div>
     <div class="stats reveal">
-      <div><b>7</b><span>MODULE · 1 PLUGIN</span></div>
-      <div><b>8×</b><span>TRUE-PEAK-OVERSAMPLING</span></div>
+      <div><b>7</b><span>Module · 1 Plugin</span></div>
+      <div><b>8×</b><span>True-Peak-Oversampling</span></div>
       <div><b>BS.1770</b><span>LUFS · TP · LRA</span></div>
     </div>
   </div>
@@ -95,7 +82,7 @@
 <section class="sec" id="kette">
   <div class="wrap">
     <div class="head reveal">
-      <div class="eyebrow">DIE SIGNALKETTE</div>
+      <div class="eyebrow">Die Signalkette</div>
       <h2>Sieben Stationen. <span class="glowtxt">Ein Klang.</span></h2>
       <p>In genau dieser Reihenfolge – so wie man auch mit einzelnen Plugins mastern würde. Jedes Modul lässt sich per Klick aus- und einschalten.</p>
     </div>
@@ -115,7 +102,7 @@
 <section class="sec" id="loudness">
   <div class="wrap">
     <div class="head reveal">
-      <div class="eyebrow">LOUDNESS-MODI</div>
+      <div class="eyebrow">Loudness-Modi</div>
       <h2>Wähl die Plattform.<br><span class="silver">UBMaster sagt dir den Rest.</span></h2>
       <p>Jeder Modus setzt Ziel-LUFS und Ceiling. Die Empfehlungsbox rechnet live mit und sagt dir in Klartext, was du drehen musst.</p>
     </div>
@@ -129,7 +116,7 @@
           <div><i>CEILING</i><b id="tCeil">-1.0<small>dBTP</small></b></div>
           <div><i>DEIN MIX</i><b id="tMix">-9.6<small>LUFS</small></b></div>
         </div>
-        <label class="custom" id="customRow"><span class="mono dim">CUSTOM</span><input type="range" id="customLufs" min="-30" max="-5" step="0.5" value="-14"></label>
+        <label class="custom" id="customRow"><span class="mono dim">Custom</span><input type="range" id="customLufs" min="-30" max="-5" step="0.5" value="-14"></label>
         <p class="note" id="platNote">Spotify normalisiert auf −14 LUFS. Bist du lauter, wirst du runtergedreht – nimm dann −2 dBTP als Ceiling.</p>
       </div>
       <div class="meters panel reveal">
@@ -137,7 +124,7 @@
         <div class="mrow"><i>SHORT-TERM</i><div class="bar"><span id="mS"></span><em id="mkS"></em></div><b id="vS">-9.2</b></div>
         <div class="mrow"><i>TRUE PEAK</i><div class="bar"><span id="mT"></span><em id="mkT"></em></div><b id="vT">-0.3</b></div>
         <div class="mrow"><i>LRA</i><div class="bar"><span id="mL"></span></div><b id="vL">4.8 LU</b></div>
-        <div class="advice"><div class="eyebrow" id="advHead">EMPFEHLUNG · SPOTIFY −14 LUFS</div><h4 id="advTitle">4.4 dB lauter als das Ziel</h4><ul id="advList"></ul></div>
+        <div class="advice"><div class="eyebrow" id="advHead">Empfehlung · Spotify −14 LUFS</div><h4 id="advTitle">4.4 dB lauter als das Ziel</h4><ul id="advList"></ul></div>
         <p class="fine">Beispiel-Werte eines lauten Club-Mixes – im Plugin misst UBMaster deinen Track live.</p>
       </div>
     </div>
@@ -148,7 +135,7 @@
 <section class="sec" id="plugin">
   <div class="wrap">
     <div class="head reveal">
-      <div class="eyebrow">DAS PLUGIN</div>
+      <div class="eyebrow">Das Plugin</div>
       <h2>Schwarz. Clean. <span class="glowtxt">Ein Halo.</span></h2>
       <p>In der Mitte der Loudness Halo – ein Spektrum-Ring wie Vinyl-Rillen mit deinem Ziel als leuchtendem Marker. Darunter die Kette, unten Meter und Empfehlungen.</p>
     </div>
@@ -169,7 +156,7 @@
 <section class="sec" id="vergleich">
   <div class="wrap">
     <div class="head reveal">
-      <div class="eyebrow">EIN PLUGIN STATT SIEBEN</div>
+      <div class="eyebrow">Ein Plugin statt sieben</div>
       <h2>Alles drin, was eine<br><span class="silver">Mastering-Kette braucht.</span></h2>
       <p>Welche Aufgabe jedes Modul übernimmt – und mit welchen bekannten Plugins es sich von der Funktion her vergleichen lässt.</p>
     </div>
@@ -193,24 +180,24 @@
 </section>
 
 <!-- DOWNLOAD -->
-<section class="sec" id="download">
+<section class="sec" id="download"><span id="beta"></span>
   <div class="wrap">
     <div class="head reveal">
-      <div class="eyebrow">DOWNLOAD · VERSION <span class="ver">1.0.0</span></div>
-      <h2>Holen. Installieren. Mastern.</h2>
-      <p>Installer + Deinstaller für beide Systeme. Danach DAW neu starten – UBMaster liegt unter <b>UNIQUEBABY</b>. Als letztes Plugin auf den Master-Bus.</p>
+      <div class="eyebrow">Beta · Version <span class="ver">1.0.0</span></div>
+      <h2>Anfragen. Installieren. Mastern.</h2>
+      <p>UBMaster läuft aktuell als Beta auf Anfrage: Du bekommst Installer + Deinstaller für dein System per E-Mail. Danach DAW neu starten – UBMaster liegt unter <b>UNIQUEBABY</b>. Als letztes Plugin auf den Master-Bus.</p>
     </div>
     <div class="dl">
       <div class="dl-card panel reveal">
-        <div class="os"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10 4.5v7H3zm8-1.15L21 3v8.5H11zM3 12.5h7v7l-7-1zm8 0h10V21l-10-1.4z" fill="currentColor"/></svg><div><h3>Windows</h3><span class="mono dim">10 / 11 · 64-BIT</span></div></div>
+        <div class="os"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10 4.5v7H3zm8-1.15L21 3v8.5H11zM3 12.5h7v7l-7-1zm8 0h10V21l-10-1.4z" fill="currentColor"/></svg><div><h3>Windows</h3><span class="mono dim">10 / 11 · 64-Bit</span></div></div>
         <ul><li>VST3 → <code>Common Files\VST3</code></li><li>Standalone-App + Startmenü</li><li>Deinstaller unter „Apps“</li></ul>
-        <a class="btn primary wide" href="https://github.com/gelounique/ubmaster/releases/latest/download/UBMaster-Windows-Setup.exe">UBMaster-Windows-Setup.exe</a>
+        <a class="btn primary wide ubx-beta" href="#beta-anfragen" data-app="UBMaster" data-os="Windows">Beta anfragen · Windows</a>
         <p class="fine">SmartScreen-Hinweis? „Weitere Informationen“ › „Trotzdem ausführen“.</p>
       </div>
       <div class="dl-card panel reveal">
-        <div class="os"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.5 2-3.6 2.1-3.7a4.6 4.6 0 0 0-3.6-2c-1.5-.2-3 .9-3.7.9-.8 0-2-.9-3.2-.9a4.8 4.8 0 0 0-4 2.5c-1.8 3-.5 7.5 1.2 9.9.8 1.2 1.8 2.5 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8 2.2-1.2 3-2.4a10 10 0 0 0 1.4-2.8 4.3 4.3 0 0 1-2.7-4ZM14 5.2a4.4 4.4 0 0 0 1-3.2 4.5 4.5 0 0 0-3 1.5 4.2 4.2 0 0 0-1 3.1A3.7 3.7 0 0 0 14 5.2Z" fill="currentColor"/></svg><div><h3>macOS</h3><span class="mono dim">10.13+ · APPLE SILICON &amp; INTEL</span></div></div>
+        <div class="os"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.5 2-3.6 2.1-3.7a4.6 4.6 0 0 0-3.6-2c-1.5-.2-3 .9-3.7.9-.8 0-2-.9-3.2-.9a4.8 4.8 0 0 0-4 2.5c-1.8 3-.5 7.5 1.2 9.9.8 1.2 1.8 2.5 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8 2.2-1.2 3-2.4a10 10 0 0 0 1.4-2.8 4.3 4.3 0 0 1-2.7-4ZM14 5.2a4.4 4.4 0 0 0 1-3.2 4.5 4.5 0 0 0-3 1.5 4.2 4.2 0 0 0-1 3.1A3.7 3.7 0 0 0 14 5.2Z" fill="currentColor"/></svg><div><h3>macOS</h3><span class="mono dim">10.13+ · Apple Silicon &amp; Intel</span></div></div>
         <ul><li>VST3 + Audio Unit (Logic, GarageBand)</li><li>Standalone-App</li><li>Deinstaller im DMG</li></ul>
-        <a class="btn primary wide" href="https://github.com/gelounique/ubmaster/releases/latest/download/UBMaster-macOS.dmg">UBMaster-macOS.dmg</a>
+        <a class="btn primary wide ubx-beta" href="#beta-anfragen" data-app="UBMaster" data-os="Mac">Beta anfragen · Mac</a>
         <p class="fine">Installer per <b>Rechtsklick › Öffnen</b> starten (nicht notarisiert).</p>
       </div>
     </div>
@@ -228,7 +215,7 @@
 <section class="sec" id="software">
   <div class="wrap">
     <div class="head reveal">
-      <div class="eyebrow">UNIQUEBABY SOFTWARE</div>
+      <div class="eyebrow">UNIQUEBABY Software</div>
       <h2>Die UB-Familie.</h2>
     </div>
     <div class="family">
@@ -243,7 +230,7 @@
   <div class="wrap narrow">
     <div class="panel reveal cr">
       <img src="assets/icon-256.png" alt="UBMaster Icon" width="120" height="120">
-      <div class="eyebrow">ENTWICKELT VON</div>
+      <div class="eyebrow">Entwickelt von</div>
       <h2>unique &amp; MELO</h2>
       <p class="names">UNIQUEBABY</p>
       <div class="cta"><a class="btn ghost" href="https://uniquebaby.de" target="_blank" rel="noopener">uniquebaby.de</a><a class="btn ghost" href="https://instagram.com/gelounique" target="_blank" rel="noopener">@gelounique</a><a class="btn ghost" href="https://github.com/gelounique/ubmaster" target="_blank" rel="noopener">GitHub</a></div>
@@ -253,13 +240,9 @@
 
 </main>
 
-<footer class="foot">
-  <div class="wrap foot-in">
-    <span><img src="assets/ub-white.png" alt="" height="16"> UBMaster · © 2026 unique &amp; MELO · UNIQUEBABY</span>
-    <span class="foot-links"><a href="https://uniquebaby.de">uniquebaby.de</a><a href="https://ubgrade.uniquebaby.de">UBGrade</a><a href="https://ubtune.uniquebaby.de">UBTune</a><a href="https://github.com/gelounique/ubmaster">GitHub</a></span>
-  </div>
-</footer>
+<footer class="ft"><div class="wrap"><div class="ft-l"><a href="https://uniquebaby.de/" aria-label="UNIQUEBABY"><img src="ubx/uniquebaby.png" alt="UNIQUEBABY"></a><span>© 2026</span></div><nav aria-label="Legal"><a href="https://uniquebaby.de/">Startseite</a><a href="https://uniquebaby.de/lab">UB Lab</a><a href="https://ubtune.uniquebaby.de">UBTune</a><a href="https://ubgrade.uniquebaby.de">UBGrade</a><a href="https://uniquebaby.de/impressum">Impressum</a><a href="https://uniquebaby.de/datenschutz">Datenschutz</a></nav></div></footer>
 
 <script src="js/site.js?v=100"></script>
-<script src="/ub-i18n-en.js?v=2611251" defer></script><script src="/ub-i18n.js?v=2611251" defer></script></body>
+<script src="/ub-i18n-en.js?v=2611251" defer></script><script src="/ub-i18n.js?v=2611251" defer></script><script src="ubx/ubx-fx.js?v=202611301" defer></script><script src="ubx/ubx-beta.js?v=202611301" defer></script>
+</body>
 </html>
