@@ -9,6 +9,7 @@ using namespace theme;
 // ================================================================================================ NavBar
 NavBar::NavBar (UBMasterProcessor& p) : proc (p)
 {
+    startTimerHz (30);   // wordmark animation
     for (int i = 0; i < (int) platforms().size(); ++i)
     {
         auto* b = pills.add (new PillButton (platforms()[(size_t) i].name));
@@ -66,11 +67,7 @@ void NavBar::paint (juce::Graphics& g)
     g.setColour (juce::Colours::white.withAlpha (0.10f)); g.drawRoundedRectangle (b.reduced (0.5f), b.getHeight() * 0.5f, 1.0f);
     g.setColour (juce::Colours::white.withAlpha (0.06f)); g.drawHorizontalLine (1, b.getX() + 30, b.getRight() - 30);
     // brand
-    auto lg = logo();
-    g.setOpacity (1.0f);
-    g.drawImage (lg, juce::Rectangle<float> (22, 15, 54, 26), juce::RectanglePlacement::centred);
-    g.setColour (text); g.setFont (sans (21.0f, 700));
-    g.drawText ("UBMaster", 84, 0, 140, getHeight(), juce::Justification::centredLeft);
+    mark.draw (g, 17.0f, 6.0f, 44.0f, ubmark::now());
     // target field frame
     auto tf = target.getBounds().toFloat().expanded (4, 2);
     g.setColour (juce::Colours::black.withAlpha (0.45f)); g.fillRoundedRectangle (tf, tf.getHeight() * 0.5f);

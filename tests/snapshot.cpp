@@ -7,6 +7,7 @@
 int main (int argc, char** argv)
 {
     juce::ScopedJuceInitialiser_GUI init;
+    ubmark::fixedTime = 1.25;   // wordmark frozen at a good looking moment
     const juce::String out = argc > 1 ? argv[1] : "/tmp/ubmaster.png";
     const int module = argc > 2 ? juce::String (argv[2]).getIntValue() : 0;
     const float scale = argc > 3 ? juce::String (argv[3]).getFloatValue() : 1.0f;

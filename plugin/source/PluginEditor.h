@@ -6,9 +6,10 @@
 #include "ui/Widgets.h"
 #include "ui/Halo.h"
 #include "ui/Panels.h"
+#include "ui/UBMark.h"
 
 /** Glass navbar: brand, platform pills, target LUFS field */
-class NavBar : public juce::Component, private juce::AudioProcessorValueTreeState::Listener
+class NavBar : public juce::Component, private juce::AudioProcessorValueTreeState::Listener, private juce::Timer
 {
 public:
     explicit NavBar (UBMasterProcessor& p);
@@ -22,6 +23,8 @@ private:
     UBMasterProcessor& proc;
     juce::OwnedArray<PillButton> pills;
     juce::TextEditor target;
+    ubmark::Mark mark { ubmark::Kind::master };
+    void timerCallback() override { if (isShowing()) repaint (16, 0, 160, getHeight()); }
 };
 
 /** One card of the signal chain */

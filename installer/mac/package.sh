@@ -3,7 +3,7 @@
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"; ROOT="$HERE/../.."
 ART="${1:-$ROOT/build/UBMaster_artefacts/Release}"
-VER="${2:-1.0.0}"
+VER="${2:-1.0.1}"
 OUT="$ROOT/dist"; WORK="$ROOT/build/pkg"
 rm -rf "$WORK"; mkdir -p "$WORK"/{vst3,au,aax,app,pkgs,dmg} "$OUT"
 
