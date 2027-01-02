@@ -43,4 +43,4 @@ CI: `.github/workflows/build.yml` — Tests + pluginval (Linux), Build + pluginv
 
 Alle genannten Fremd-Produktnamen auf der Webseite sind Marken ihrer jeweiligen Inhaber; UBMaster steht in keiner Verbindung zu diesen Herstellern.
 
-© 2026 unique & MELO · UNIQUEBABY — alle Rechte vorbehalten.
+© 2027 unique & MELO · UNIQUEBABY — alle Rechte vorbehalten.
